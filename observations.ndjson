@@ -1,0 +1,17 @@
+{"seq": 1, "device": "reference", "kind": "cert", "unit": "REF-2", "rev": 1, "from": 0, "to": 400, "min": 20, "max": 80}
+{"seq": 2, "device": "gateway", "kind": "install", "port": "H1", "install": "h1a", "sensor": "H-17", "at": 10}
+{"seq": 3, "device": "bench", "kind": "fit", "sensor": "H-17", "code": "c3", "band": "high", "gain": 1, "offset": 1}
+{"seq": 4, "device": "bench", "kind": "cal_run", "sensor": "H-17", "reference": "REF-2", "level": 55, "reported": 54.4, "at": 15, "refs": [1, 3]}
+{"seq": 5, "device": "bench", "kind": "cal_run", "sensor": "H-17", "reference": "REF-2", "level": 70, "reported": 69.4, "at": 20, "refs": [1, 3]}
+{"seq": 6, "device": "gateway", "kind": "coeff", "port": "H1", "install": "h1a", "sensor": "H-17", "code": "c3", "band": "high", "at": 30, "refs": [3, 4, 5]}
+{"seq": 7, "device": "gateway", "kind": "raw_report", "port": "H1", "install": "h1a", "sensor": "H-17", "code": "c3", "raw": 56, "observed_at": 47, "refs": [6]}
+{"seq": 8, "device": "desk", "kind": "source_receipt", "receipt": "Q119", "at": 48, "observed_at": 47, "use": "chamber", "refs": [7]}
+{"seq": 9, "device": "gateway", "kind": "install", "port": "H1", "install": "h1b", "sensor": "H-20", "at": 60}
+{"seq": 10, "device": "gateway", "kind": "raw_report", "port": "H1", "install": "h1b", "sensor": "H-20", "code": "c3", "raw": 57, "observed_at": 62, "refs": [9]}
+{"seq": 11, "device": "bench", "kind": "fit", "sensor": "H-20", "code": "c3", "band": "low", "gain": 1, "offset": 0.5}
+{"seq": 12, "device": "bench", "kind": "cal_run", "sensor": "H-20", "reference": "REF-2", "level": 25, "reported": 24.6, "at": 75, "refs": [1, 11]}
+{"seq": 13, "device": "bench", "kind": "cal_run", "sensor": "H-20", "reference": "REF-2", "level": 40, "reported": 39.8, "at": 80, "refs": [1, 11]}
+{"seq": 14, "device": "gateway", "kind": "coeff", "port": "H1", "install": "h1b", "sensor": "H-20", "code": "c3", "band": "low", "at": 84, "refs": [9, 11, 12, 13]}
+{"seq": 15, "device": "gateway", "kind": "raw_report", "port": "H1", "install": "h1b", "sensor": "H-20", "code": "c3", "raw": 35, "observed_at": 90, "refs": [14]}
+{"seq": 16, "device": "gateway", "kind": "raw_report", "port": "H1", "install": "h1a", "sensor": "H-17", "code": "c3", "raw": 60, "observed_at": 53, "arrived": 98, "refs": [6]}
+{"seq": 17, "device": "reference", "kind": "cert_change", "unit": "REF-2", "rev": 2, "from": 0, "to": 400, "min": 20, "max": 65, "at": 100, "refs": [1]}

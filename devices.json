@@ -1,0 +1,17 @@
+{
+  "bench": {
+    "type": "calibration"
+  },
+  "reference": {
+    "type": "standard"
+  },
+  "gateway": {
+    "ports": [
+      "H1",
+      "H2"
+    ]
+  },
+  "desk": {
+    "type": "maintenance"
+  }
+}

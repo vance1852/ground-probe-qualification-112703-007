@@ -1,0 +1,27 @@
+{
+  "bands": {
+    "low": [
+      20,
+      45
+    ],
+    "high": [
+      45,
+      80
+    ]
+  },
+  "tolerance_rh": 1.0,
+  "required_levels": {
+    "low": [
+      25,
+      40
+    ],
+    "high": [
+      55,
+      70
+    ]
+  },
+  "max_residual": 0.7,
+  "bands_upper_inclusive": [
+    "high"
+  ]
+}
